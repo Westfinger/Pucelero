@@ -38,8 +38,8 @@ Para instalarse, la app tiene que estar en una dirección https. Dos opciones:
 3) ACTUALIZARLA
 ---------------
 Si cambias index.html, sube la carpeta de nuevo y cambia en sw.js la línea
-  const VERSION = 'callejero-v1';
-por 'callejero-v2' (y así sucesivamente) para que los móviles descarguen la
+  const VERSION = 'callejero-v22';
+por 'callejero-v23' (y así sucesivamente) para que los móviles descarguen la
 versión nueva.
 
 Datos: Ayuntamiento de Valladolid (GISAVA) y © colaboradores de OpenStreetMap (ODbL).
